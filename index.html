@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <textarea style="width: 400px; height: 300px;" id="envArea"></textarea>
+        <div class="buttons">
+            <button id="btnTest">Вставить тестовый .env</button>
+            <button id="btnCheck">Проверить конфиг</button>
+            <button id="btnSformirovat">Сформировать .env.example</button>
+        </div>
+        <div class="statistic">
+            <p>всего строк с настройками: <span id="allRows"></span></p>
+            <p>валидных: <span id="validRows"></span></p>
+            <p>с ошибками: <span id="wrongRows"></span></p>
+            <p>синтаксических ошибок: <span id="syntaxErrors"></span></p>
+        </div>
+        <div class="filter">
+            <select id="filter">
+                <option value="all">Все</option>
+                <option value="errors">Только ошибки</option>
+            </select>
+            <table>
+                <thead>
+                    <tr>
+                        <th>№ строки</th>
+                        <th>Ключ</th>
+                        <th>Значение</th>
+                        <th>Статус / Описание ошибки</th>
+                    </tr>
+                </thead>
+                <tbody id="table"></tbody>
+            </table>
+        </div>
+        <div class="vivod">
+            <pre id="envExample"></pre>
+            <button id="btnCopy">Копировать</button>
+            <button id="btnDownload">Скачать .env.example</button>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
